@@ -1,4 +1,4 @@
-package ru.vs.cs.OOP.mordvinovil.task1.filecomparator;
+package ru.vs.cs.OOP.mordvinovil.task1;
 
 import ru.vs.cs.OOP.mordvinovil.task1.filecomparator.comparator.FileComparator;
 import ru.vs.cs.OOP.mordvinovil.task1.filecomparator.model.ComparisonResult;
@@ -22,10 +22,10 @@ public class App {
 
     private static void compareFiles(String filePath1, String filePath2) {
         try {
-            System.out.println("🔍 Сравнение файлов:");
-            System.out.println("📄 Файл 1: " + filePath1);
-            System.out.println("📄 Файл 2: " + filePath2);
-            System.out.println("⏳ Обработка...\n");
+            System.out.println(" Сравнение файлов:");
+            System.out.println("Файл 1: " + filePath1);
+            System.out.println("Файл 2: " + filePath2);
+            System.out.println("Обработка...\n");
 
             FileReader fileReader = new FileReader();
             FileContent file1 = fileReader.readFile(new File(filePath1));

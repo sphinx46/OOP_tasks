@@ -1,198 +1,28 @@
-2025-09-17 19:19:23.375 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:19:23.377 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (8 vs 5)
-2025-09-17 19:19:23.378 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 8 строк vs 5 строк
-2025-09-17 19:19:23.379 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 8
-2025-09-17 19:19:23.380 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:19:23.380 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:19:23.381 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: MODIFIED
-2025-09-17 19:19:23.381 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 5: MODIFIED
-2025-09-17 19:19:23.381 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 6: REMOVED
-2025-09-17 19:19:23.381 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 7: REMOVED
-2025-09-17 19:19:23.381 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 8: REMOVED
-2025-09-17 19:19:23.381 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 7 из 8 строк
-2025-09-17 19:21:09.347 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.348 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (2 vs 3)
-2025-09-17 19:21:09.350 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 3 строк
-2025-09-17 19:21:09.351 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:21:09.352 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: ADDED
-2025-09-17 19:21:09.352 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:21:09.362 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.362 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:21:09.363 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 0 строк vs 0 строк
-2025-09-17 19:21:09.363 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 0
-2025-09-17 19:21:09.363 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 0
-2025-09-17 19:21:09.367 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:21:09.398 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:21:09.399 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:21:09.399 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:21:09.416 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.416 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:21:09.416 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 3 строк
-2025-09-17 19:21:09.416 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:21:09.417 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:21:09.417 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:21:09.426 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.426 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (3 vs 4)
-2025-09-17 19:21:09.427 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 4 строк
-2025-09-17 19:21:09.427 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 4
-2025-09-17 19:21:09.427 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: ADDED
-2025-09-17 19:21:09.427 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 4 строк
-2025-09-17 19:21:09.431 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.431 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (4 vs 2)
-2025-09-17 19:21:09.431 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 4 строк vs 2 строк
-2025-09-17 19:21:09.431 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 4
-2025-09-17 19:21:09.432 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: REMOVED
-2025-09-17 19:21:09.432 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: REMOVED
-2025-09-17 19:21:09.432 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 2 из 4 строк
-2025-09-17 19:21:09.436 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.436 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:21:09.436 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:21:09.436 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:21:09.437 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 2
-2025-09-17 19:21:09.442 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.442 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (0 vs 1)
-2025-09-17 19:21:09.442 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 0 строк vs 1 строк
-2025-09-17 19:21:09.442 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 1
-2025-09-17 19:21:09.442 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: ADDED
-2025-09-17 19:21:09.442 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
-2025-09-17 19:21:09.445 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (2 vs 3)
-2025-09-17 19:21:09.447 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:21:09.450 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.450 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 1
-2025-09-17 19:21:09.450 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 1 строк vs 1 строк
-2025-09-17 19:21:09.450 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 1
-2025-09-17 19:21:09.450 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:21:09.450 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
-2025-09-17 19:21:09.453 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.453 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:21:09.453 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:21:09.454 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:21:09.454 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 2
-2025-09-17 19:21:09.487 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.487 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 1
-2025-09-17 19:21:09.487 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 3 строк
-2025-09-17 19:21:09.488 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:21:09.488 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:21:09.488 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:21:09.488 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 2 из 3 строк
-2025-09-17 19:21:09.490 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.490 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (3 vs 2)
-2025-09-17 19:21:09.491 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 2 строк
-2025-09-17 19:21:09.491 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:21:09.491 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: REMOVED
-2025-09-17 19:21:09.491 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:21:09.494 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:21:09.494 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:21:09.494 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:21:09.495 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:21:09.495 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:21:09.495 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 2 строк
-2025-09-17 19:27:51.858 [DEBUG] o.m.filecomparator.reader.FileReader - Начало чтения файла: /Users/mordvinovila/Desktop/file.txt
-2025-09-17 19:27:51.861 [INFO ] o.m.filecomparator.reader.FileReader - Успешно прочитано 8 строк из файла: file.txt
-2025-09-17 19:27:51.861 [DEBUG] o.m.filecomparator.reader.FileReader - Начало чтения файла: /Users/mordvinovila/Desktop/file2.txt
-2025-09-17 19:27:51.862 [INFO ] o.m.filecomparator.reader.FileReader - Успешно прочитано 5 строк из файла: file2.txt
-2025-09-17 19:27:51.862 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:27:51.862 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (8 vs 5)
-2025-09-17 19:27:51.863 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 8 строк vs 5 строк
-2025-09-17 19:27:51.863 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 8
-2025-09-17 19:27:51.864 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: MODIFIED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 5: MODIFIED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 6: REMOVED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 7: REMOVED
-2025-09-17 19:27:51.865 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 8: REMOVED
-2025-09-17 19:27:51.865 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 7 из 8 строк
-2025-09-17 19:28:08.056 [DEBUG] o.m.filecomparator.reader.FileReader - Начало чтения файла: /Users/mordvinovila/Desktop/file.txt
-2025-09-17 19:28:08.058 [INFO ] o.m.filecomparator.reader.FileReader - Успешно прочитано 8 строк из файла: file.txt
-2025-09-17 19:28:08.058 [DEBUG] o.m.filecomparator.reader.FileReader - Начало чтения файла: /Users/mordvinovila/Desktop/file2.txt
-2025-09-17 19:28:08.059 [INFO ] o.m.filecomparator.reader.FileReader - Успешно прочитано 5 строк из файла: file2.txt
-2025-09-17 19:28:08.059 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:28:08.060 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (8 vs 5)
-2025-09-17 19:28:08.060 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 8 строк vs 5 строк
-2025-09-17 19:28:08.060 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 8
-2025-09-17 19:28:08.061 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: MODIFIED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 5: MODIFIED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 6: REMOVED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 7: REMOVED
-2025-09-17 19:28:08.062 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 8: REMOVED
-2025-09-17 19:28:08.062 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 7 из 8 строк
-2025-09-17 19:29:09.952 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:09.953 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (2 vs 3)
-2025-09-17 19:29:09.955 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 3 строк
-2025-09-17 19:29:09.955 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:29:09.956 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: ADDED
-2025-09-17 19:29:09.956 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:29:09.964 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:09.964 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:29:09.964 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 0 строк vs 0 строк
-2025-09-17 19:29:09.964 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 0
-2025-09-17 19:29:09.964 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 0
-2025-09-17 19:29:09.968 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:29:09.996 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:29:09.996 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:29:09.996 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: один или оба null
-2025-09-17 19:29:10.011 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.011 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:29:10.012 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 3 строк
-2025-09-17 19:29:10.012 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:29:10.012 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:29:10.012 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:29:10.016 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.016 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (3 vs 4)
-2025-09-17 19:29:10.017 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 4 строк
-2025-09-17 19:29:10.017 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 4
-2025-09-17 19:29:10.017 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: ADDED
-2025-09-17 19:29:10.017 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 4 строк
-2025-09-17 19:29:10.022 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.022 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (4 vs 2)
-2025-09-17 19:29:10.022 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 4 строк vs 2 строк
-2025-09-17 19:29:10.023 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 4
-2025-09-17 19:29:10.023 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: REMOVED
-2025-09-17 19:29:10.023 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 4: REMOVED
-2025-09-17 19:29:10.023 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 2 из 4 строк
-2025-09-17 19:29:10.026 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.026 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:29:10.026 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:29:10.027 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:29:10.027 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 2
-2025-09-17 19:29:10.029 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.029 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (0 vs 1)
-2025-09-17 19:29:10.029 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 0 строк vs 1 строк
-2025-09-17 19:29:10.029 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 1
-2025-09-17 19:29:10.029 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: ADDED
-2025-09-17 19:29:10.029 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
-2025-09-17 19:29:10.032 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (2 vs 3)
-2025-09-17 19:29:10.035 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:29:10.036 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.036 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 1
-2025-09-17 19:29:10.036 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 1 строк vs 1 строк
-2025-09-17 19:29:10.037 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 1
-2025-09-17 19:29:10.037 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:29:10.037 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
-2025-09-17 19:29:10.039 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.039 [DEBUG] o.m.f.comparator.FileComparator - Файлы идентичны
-2025-09-17 19:29:10.039 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:29:10.040 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:29:10.040 [INFO ] o.m.f.comparator.FileComparator - Файлы идентичны. Строк: 2
-2025-09-17 19:29:10.067 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.068 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 1
-2025-09-17 19:29:10.068 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 3 строк
-2025-09-17 19:29:10.068 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:29:10.068 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 1: MODIFIED
-2025-09-17 19:29:10.069 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:29:10.069 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 2 из 3 строк
-2025-09-17 19:29:10.070 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.070 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: разное количество строк (3 vs 2)
-2025-09-17 19:29:10.070 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 3 строк vs 2 строк
-2025-09-17 19:29:10.070 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 3
-2025-09-17 19:29:10.070 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 3: REMOVED
-2025-09-17 19:29:10.070 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
-2025-09-17 19:29:10.072 [DEBUG] o.m.f.comparator.FileComparator - Начало сравнения файлов
-2025-09-17 19:29:10.072 [DEBUG] o.m.f.comparator.FileComparator - Файлы не идентичны: различие в строке 2
-2025-09-17 19:29:10.072 [INFO ] o.m.f.comparator.FileComparator - Сравнение файлов: 2 строк vs 2 строк
-2025-09-17 19:29:10.072 [DEBUG] o.m.f.comparator.FileComparator - Максимальное количество строк для сравнения: 2
-2025-09-17 19:29:10.072 [DEBUG] o.m.f.comparator.FileComparator - Различие в строке 2: MODIFIED
-2025-09-17 19:29:10.072 [INFO ] o.m.f.comparator.FileComparator - Сравнение завершено. Найдено различий: 1 из 2 строк
+2025-10-16 12:49:08.457 [INFO ] r.v.c.O.m.t.f.reader.FileReader - Успешно прочитано 390 строк из файла: file.txt
+2025-10-16 12:49:08.468 [INFO ] r.v.c.O.m.t.f.reader.FileReader - Успешно прочитано 5 строк из файла: file2.txt
+2025-10-16 12:49:08.468 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 390 строк vs 5 строк
+2025-10-16 12:49:08.473 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 390 из 390 строк
+2025-10-16 13:18:34.104 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 2 строк vs 3 строк
+2025-10-16 13:18:34.105 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
+2025-10-16 13:18:34.111 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 0 строк vs 0 строк
+2025-10-16 13:18:34.111 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Файлы идентичны. Строк: 0
+2025-10-16 13:18:34.138 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 3 строк vs 3 строк
+2025-10-16 13:18:34.138 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
+2025-10-16 13:18:34.140 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 3 строк vs 4 строк
+2025-10-16 13:18:34.141 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 4 строк
+2025-10-16 13:18:34.143 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 4 строк vs 2 строк
+2025-10-16 13:18:34.143 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 2 из 4 строк
+2025-10-16 13:18:34.145 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 2 строк vs 2 строк
+2025-10-16 13:18:34.146 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Файлы идентичны. Строк: 2
+2025-10-16 13:18:34.147 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 0 строк vs 1 строк
+2025-10-16 13:18:34.148 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
+2025-10-16 13:18:34.151 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 1 строк vs 1 строк
+2025-10-16 13:18:34.151 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 1 строк
+2025-10-16 13:18:34.152 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 2 строк vs 2 строк
+2025-10-16 13:18:34.152 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Файлы идентичны. Строк: 2
+2025-10-16 13:18:34.168 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 3 строк vs 3 строк
+2025-10-16 13:18:34.168 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 2 из 3 строк
+2025-10-16 13:18:34.169 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 3 строк vs 2 строк
+2025-10-16 13:18:34.169 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 3 строк
+2025-10-16 13:18:34.171 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение файлов: 2 строк vs 2 строк
+2025-10-16 13:18:34.171 [INFO ] r.v.c.O.m.t.f.c.FileComparator - Сравнение завершено. Найдено различий: 1 из 2 строк

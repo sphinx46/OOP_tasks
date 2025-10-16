@@ -37,17 +37,14 @@ public class ResultWriter {
     }
 
     private void printSummary(ComparisonResult result) {
-        System.out.println("╔══════════════════════════════════════╗");
-        System.out.println("║           РЕЗУЛЬТАТ СРАВНЕНИЯ        ║");
-        System.out.println("╠══════════════════════════════════════╣");
-        System.out.printf ("║ Файлы идентичны: %-18s ║\n", result.isIdentical() ? "ДА" : "НЕТ");
-        System.out.printf ("║ Строк в файле 1: %-18d ║\n", result.getTotalLinesFile1());
-        System.out.printf ("║ Строк в файле 2: %-18d ║\n", result.getTotalLinesFile2());
-        System.out.println("╚══════════════════════════════════════╝");
+        System.out.println("         РЕЗУЛЬТАТ СРАВНЕНИЯ       ");
+        System.out.printf ("|| Файлы идентичны: %-18s ||\n", result.isIdentical() ? "ДА" : "НЕТ");
+        System.out.printf ("|| Строк в файле 1: %-18d ||\n", result.getTotalLinesFile1());
+        System.out.printf ("|| Строк в файле 2: %-18d ||\n", result.getTotalLinesFile2());
     }
 
     private void printDetailedDifferences(ComparisonResult result) {
-        System.out.println("\n════════════════ ДЕТАЛЬНЫЕ РАЗЛИЧИЯ ════════════════");
+        System.out.println("\n ДЕТАЛЬНЫЕ РАЗЛИЧИЯ ");
 
         List<LineDifference> differences = result.getLineDifference();
         for (LineDifference diff : differences) {
@@ -58,17 +55,17 @@ public class ResultWriter {
     }
 
     private void printLineDifference(LineDifference diff) {
-        System.out.printf("\n📝 СТРОКА %d: %s%n", diff.getLineNumber() + 1, getTypeDescription(diff.getType()));
+        System.out.printf("\n СТРОКА %d: %s%n", diff.getLineNumber() + 1, getTypeDescription(diff.getType()));
 
         switch (diff.getType()) {
             case ADDED:
-                System.out.printf("   ➕ Добавлено: \"%s\"%n", diff.getLineFile2());
+                System.out.printf("    Добавлено: \"%s\"%n", diff.getLineFile2());
                 break;
             case REMOVED:
-                System.out.printf("   ➖ Удалено: \"%s\"%n", diff.getLineFile1());
+                System.out.printf("    Удалено: \"%s\"%n", diff.getLineFile1());
                 break;
             case MODIFIED:
-                System.out.printf("   🔄 Изменено: \"%s\" -> \"%s\"%n",
+                System.out.printf("   Изменено: \"%s\" -> \"%s\"%n",
                     diff.getLineFile1(), diff.getLineFile2());
                 printWordDifferences(diff);
                 break;
@@ -78,17 +75,17 @@ public class ResultWriter {
     private void printWordDifferences(LineDifference diff) {
         List<WordDifference> wordDiffs = diff.getWordDifferences();
         if (wordDiffs != null && !wordDiffs.isEmpty()) {
-            System.out.println("   📍 Различия в словах:");
+            System.out.println("   Различия в словах:");
             for (WordDifference wordDiff : wordDiffs) {
                 if (wordDiff.getFile1Word() == null && wordDiff.getFile2Word() != null) {
-                    System.out.printf("      ➕ Слово %d: добавлено \"%s\"%n",
+                    System.out.printf("       Слово %d: добавлено \"%s\"%n",
                         wordDiff.getPosition() + 1, wordDiff.getFile2Word());
                 } else if (wordDiff.getFile2Word() == null && wordDiff.getFile1Word() != null) {
-                    System.out.printf("      ➖ Слово %d: удалено \"%s\"%n",
+                    System.out.printf("       Слово %d: удалено \"%s\"%n",
                         wordDiff.getPosition() + 1, wordDiff.getFile1Word());
                 } else if (wordDiff.getFile1Word() != null && wordDiff.getFile2Word() != null &&
                     !wordDiff.getFile1Word().equals(wordDiff.getFile2Word())) {
-                    System.out.printf("      🔄 Слово %d: \"%s\" -> \"%s\"%n",
+                    System.out.printf("      Слово %d: \"%s\" -> \"%s\"%n",
                         wordDiff.getPosition() + 1, wordDiff.getFile1Word(), wordDiff.getFile2Word());
                 }
             }

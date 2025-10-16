@@ -90,7 +90,6 @@ public class FileComparator {
                 return new ComparisonResult(false);
             }
         }
-
         logger.debug("Файлы идентичны");
         return new ComparisonResult(true);
     }
